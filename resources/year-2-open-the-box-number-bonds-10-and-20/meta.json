@@ -1,7 +1,7 @@
 {
   "id": "year-2-open-the-box-number-bonds-10-and-20",
   "title": "Number bonds 10 and 20",
-  "description": "Ten numbered mystery boxes with missing-number addition equations: five bonds to 10 and five bonds to 20. Reveal each answer after solving.",
+  "description": "Fifteen numbered mystery boxes with missing-number addition equations: five bonds to 10 and ten bonds to 20. Reveal each answer after solving.",
   "year_group": "Year 2",
   "learning_intent": "Find the missing addend in addition number bonds to 10 and 20.",
   "subjects": [
@@ -23,7 +23,7 @@
   ],
   "resource_type": "interactive game",
   "language": "en-GB",
-  "estimated_minutes": 10,
+  "estimated_minutes": 15,
   "created": "2026-11-29",
   "updated": "2026-11-29"
 }
