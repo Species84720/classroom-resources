@@ -39,38 +39,6 @@
     "url": "resources/year-2-number-spinner/"
   },
   {
-    "id": "grade-2-kangaroo-jump-two",
-    "title": "Kangaroo's Two Little Hops",
-    "description": "Teacher-led 1–100 grid: hop through both numbers and leave red curved jump marks.",
-    "year_group": "Grade 2",
-    "learning_intent": "Count forwards in ones to demonstrate adding two on a hundred square.",
-    "subjects": [
-      "Mathematics"
-    ],
-    "topics": [
-      "number",
-      "counting forwards",
-      "addition",
-      "hundred square"
-    ],
-    "themes": [
-      "kangaroo",
-      "animals"
-    ],
-    "labels": [
-      "counting in twos",
-      "jump +2",
-      "teacher-led",
-      "interactive number grid"
-    ],
-    "resource_type": "interactive teaching activity",
-    "language": "en-GB",
-    "estimated_minutes": 10,
-    "created": "2026-11-14",
-    "updated": "2026-11-14",
-    "url": "resources/grade-2-kangaroo-jump-two/"
-  },
-  {
     "id": "grade-2-kangaroo-jump-5",
     "title": "Kangaroo's Five Little Hops",
     "description": "Teacher-led 1–100 grid: 5 one-number hops with red curved trails and a circled landing.",
@@ -137,76 +105,36 @@
     "url": "resources/grade-2-kangaroo-jump-10/"
   },
   {
-    "id": "hoppy-counting-adventure",
-    "title": "Hoppy's Counting Adventure",
-    "description": "Help Hoppy hop across neighbouring numbered rocks to reunite with his little kangaroo. Teachers choose counting in 1s (1–30), 2s (2–60), 5s (5–100), or 10s (0–100). Includes hints, snakes, feedback, and a new random path on replay.",
-    "year_group": "Year 2",
-    "learning_intent": "Count forwards accurately in ones, twos, fives and tens up to 100.",
+    "id": "grade-2-kangaroo-jump-two",
+    "title": "Kangaroo's Two Little Hops",
+    "description": "Teacher-led 1–100 grid: hop through both numbers and leave red curved jump marks.",
+    "year_group": "Grade 2",
+    "learning_intent": "Count forwards in ones to demonstrate adding two on a hundred square.",
     "subjects": [
       "Mathematics"
     ],
     "topics": [
-      "counting in ones",
-      "counting in twos",
-      "counting in fives",
-      "counting in tens",
-      "number sequences"
+      "number",
+      "counting forwards",
+      "addition",
+      "hundred square"
     ],
     "themes": [
       "kangaroo",
-      "rock path",
       "animals"
     ],
     "labels": [
-      "1 to 30",
-      "2 to 60",
-      "5 to 100",
-      "0 to 100",
-      "teacher configurable",
-      "interactive game",
-      "touch activity",
-      "hints",
-      "number recognition"
+      "counting in twos",
+      "jump +2",
+      "teacher-led",
+      "interactive number grid"
     ],
-    "resource_type": "interactive game",
+    "resource_type": "interactive teaching activity",
     "language": "en-GB",
     "estimated_minutes": 10,
     "created": "2026-11-14",
-    "updated": "2026-11-15",
-    "url": "resources/hoppy-counting-adventure/"
-  },
-  {
-    "id": "number-fishing",
-    "title": "Number Fishing — Even and Odd",
-    "description": "Catch swimming numbered fish to find the next even or odd number. The fish hanging from the rod shows the current number, with varied starting numbers each round.",
-    "year_group": "Year 2",
-    "learning_intent": "Identify the next even or odd number by counting forwards in twos.",
-    "subjects": [
-      "Mathematics"
-    ],
-    "topics": [
-      "number sequences",
-      "even and odd numbers",
-      "counting in twos"
-    ],
-    "themes": [
-      "fishing",
-      "fish",
-      "ocean"
-    ],
-    "labels": [
-      "moving fish",
-      "touch activity",
-      "keyboard accessible",
-      "randomised",
-      "number fishing"
-    ],
-    "resource_type": "interactive game",
-    "language": "en-GB",
-    "estimated_minutes": 10,
-    "created": "2026-11-08",
-    "updated": "2026-11-08",
-    "url": "resources/number-fishing/"
+    "updated": "2026-11-14",
+    "url": "resources/grade-2-kangaroo-jump-two/"
   },
   {
     "id": "open-the-box-more-less-grade-2",
@@ -437,43 +365,6 @@
     "url": "resources/year-2-bird-number-song-30-to-50/"
   },
   {
-    "id": "year-2-birthday-one-more-one-less",
-    "title": "Teddy’s Birthday: One More and One Less",
-    "description": "An eight-slide birthday lesson with accurate counting pictures, gentle fades, answer reveals and teacher notes.",
-    "year_group": "Year 2",
-    "learning_intent": "Find one more and one less than numbers to 20, using objects and neighbouring numbers.",
-    "subjects": [
-      "Mathematics"
-    ],
-    "topics": [
-      "number",
-      "counting",
-      "one more",
-      "one less",
-      "addition",
-      "subtraction"
-    ],
-    "themes": [
-      "birthdays",
-      "teddy bears",
-      "parties"
-    ],
-    "labels": [
-      "PowerPoint",
-      "slides",
-      "counting to 20",
-      "teacher notes",
-      "answer reveals",
-      "whiteboards"
-    ],
-    "resource_type": "powerpoint",
-    "language": "en-GB",
-    "estimated_minutes": 15,
-    "created": "2026-10-24",
-    "updated": "2026-10-24",
-    "url": "resources/year-2-birthday-one-more-one-less/"
-  },
-  {
     "id": "year-2-caterpillar-number-order",
     "title": "Caterpillar Number Order",
     "description": "A touch-friendly game where children order 1 to 30 using teacher-controlled clues, instant feedback, rewards and optional background music.",
@@ -539,6 +430,45 @@
     "created": "2026-09-20",
     "updated": "2026-09-20",
     "url": "resources/year-2-duckling-number-parade-41-to-50/"
+  },
+  {
+    "id": "hoppy-counting-adventure",
+    "title": "Hoppy's Counting Adventure",
+    "description": "Help Hoppy hop across neighbouring numbered rocks to reunite with his little kangaroo. Teachers choose counting in 1s (1–30), 2s (2–60), 5s (5–100), or 10s (0–100). Includes hints, snakes, feedback, and a new random path on replay.",
+    "year_group": "Year 2",
+    "learning_intent": "Count forwards accurately in ones, twos, fives and tens up to 100.",
+    "subjects": [
+      "Mathematics"
+    ],
+    "topics": [
+      "counting in ones",
+      "counting in twos",
+      "counting in fives",
+      "counting in tens",
+      "number sequences"
+    ],
+    "themes": [
+      "kangaroo",
+      "rock path",
+      "animals"
+    ],
+    "labels": [
+      "1 to 30",
+      "2 to 60",
+      "5 to 100",
+      "0 to 100",
+      "teacher configurable",
+      "interactive game",
+      "touch activity",
+      "hints",
+      "number recognition"
+    ],
+    "resource_type": "interactive game",
+    "language": "en-GB",
+    "estimated_minutes": 10,
+    "created": "2026-11-14",
+    "updated": "2026-11-15",
+    "url": "resources/hoppy-counting-adventure/"
   },
   {
     "id": "year-2-jungle-number-hide-and-seek-30-to-50",
@@ -711,6 +641,39 @@
     "url": "resources/year-2-number-cards-1-to-100/"
   },
   {
+    "id": "number-fishing",
+    "title": "Number Fishing — Even and Odd",
+    "description": "Catch swimming numbered fish to find the next even or odd number. The fish hanging from the rod shows the current number, with varied starting numbers each round.",
+    "year_group": "Year 2",
+    "learning_intent": "Identify the next even or odd number by counting forwards in twos.",
+    "subjects": [
+      "Mathematics"
+    ],
+    "topics": [
+      "number sequences",
+      "even and odd numbers",
+      "counting in twos"
+    ],
+    "themes": [
+      "fishing",
+      "fish",
+      "ocean"
+    ],
+    "labels": [
+      "moving fish",
+      "touch activity",
+      "keyboard accessible",
+      "randomised",
+      "number fishing"
+    ],
+    "resource_type": "interactive game",
+    "language": "en-GB",
+    "estimated_minutes": 10,
+    "created": "2026-11-08",
+    "updated": "2026-11-08",
+    "url": "resources/number-fishing/"
+  },
+  {
     "id": "year-2-number-memory-match",
     "title": "Number Memory Match",
     "description": "A touch-friendly memory game where the teacher chooses any whole-number range and children find matching numeral pairs.",
@@ -879,6 +842,35 @@
     "url": "resources/year-2-open-the-box-counting-2s-5s-10s/"
   },
   {
+    "id": "year-2-open-the-box-odd-even",
+    "title": "Open the Box – Odd and Even",
+    "description": "Open 15 numbered boxes to identify odd and even numbers and find the next odd or even number. Tap an answer for immediate feedback, or reveal it when ready.",
+    "year_group": "Year 2",
+    "learning_intent": "Recognise odd and even numbers and find the next odd or even number.",
+    "subjects": [
+      "Mathematics"
+    ],
+    "topics": [
+      "number",
+      "odd and even",
+      "number sequences"
+    ],
+    "themes": [],
+    "labels": [
+      "open the box",
+      "odd numbers",
+      "even numbers",
+      "counting in twos",
+      "answer reveal"
+    ],
+    "resource_type": "game",
+    "language": "en-GB",
+    "estimated_minutes": 15,
+    "created": "2026-11-08",
+    "updated": "2026-11-08",
+    "url": "resources/year-2-open-the-box-odd-even/"
+  },
+  {
     "id": "year-2-open-the-box-numbers",
     "title": "Open the Box! Number Challenge",
     "description": "Open 15 numbered mystery boxes in three sets of five to practise missing numbers, numbers before and after, and true-or-false number statements. Reveal the answers when ready.",
@@ -912,35 +904,6 @@
     "created": "2026-10-09",
     "updated": "2026-10-09",
     "url": "resources/year-2-open-the-box-numbers/"
-  },
-  {
-    "id": "year-2-open-the-box-odd-even",
-    "title": "Open the Box – Odd and Even",
-    "description": "Open 15 numbered boxes to identify odd and even numbers and find the next odd or even number. Tap an answer for immediate feedback, or reveal it when ready.",
-    "year_group": "Year 2",
-    "learning_intent": "Recognise odd and even numbers and find the next odd or even number.",
-    "subjects": [
-      "Mathematics"
-    ],
-    "topics": [
-      "number",
-      "odd and even",
-      "number sequences"
-    ],
-    "themes": [],
-    "labels": [
-      "open the box",
-      "odd numbers",
-      "even numbers",
-      "counting in twos",
-      "answer reveal"
-    ],
-    "resource_type": "game",
-    "language": "en-GB",
-    "estimated_minutes": 15,
-    "created": "2026-11-08",
-    "updated": "2026-11-08",
-    "url": "resources/year-2-open-the-box-odd-even/"
   },
   {
     "id": "year-2-race-car-number-lines",
@@ -977,6 +940,43 @@
     "url": "resources/year-2-race-car-number-lines/"
   },
   {
+    "id": "year-2-birthday-one-more-one-less",
+    "title": "Teddy’s Birthday: One More and One Less",
+    "description": "An eight-slide birthday lesson with accurate counting pictures, gentle fades, answer reveals and teacher notes.",
+    "year_group": "Year 2",
+    "learning_intent": "Find one more and one less than numbers to 20, using objects and neighbouring numbers.",
+    "subjects": [
+      "Mathematics"
+    ],
+    "topics": [
+      "number",
+      "counting",
+      "one more",
+      "one less",
+      "addition",
+      "subtraction"
+    ],
+    "themes": [
+      "birthdays",
+      "teddy bears",
+      "parties"
+    ],
+    "labels": [
+      "PowerPoint",
+      "slides",
+      "counting to 20",
+      "teacher notes",
+      "answer reveals",
+      "whiteboards"
+    ],
+    "resource_type": "powerpoint",
+    "language": "en-GB",
+    "estimated_minutes": 15,
+    "created": "2026-10-24",
+    "updated": "2026-10-24",
+    "url": "resources/year-2-birthday-one-more-one-less/"
+  },
+  {
     "id": "year-2-teddy-odd-even-picture",
     "title": "Teddy's Secret Picture – Odd and Even",
     "description": "Solve eight teddy-bear clues for the next odd or even number, then colour those numbers on a 1–100 grid to reveal a hidden heart.",
@@ -1011,6 +1011,44 @@
     "created": "2026-11-08",
     "updated": "2026-11-08",
     "url": "resources/year-2-teddy-odd-even-picture/"
+  },
+  {
+    "id": "year-2-magical-christmas-tree-number-bonds",
+    "title": "The Magical Christmas Tree – Number Bonds to 20",
+    "description": "Count the baubles already on Santa’s Christmas tree and find the missing number to make 20. Correct answers add sparkling baubles, illuminate the tree and play a short festive melody; a cheeky green Grinch appears after an incorrect answer.",
+    "year_group": "Year 2",
+    "learning_intent": "Recognise and complete addition number bonds to 20 using visual counting and missing-number equations.",
+    "subjects": [
+      "Mathematics"
+    ],
+    "topics": [
+      "number bonds to 20",
+      "addition",
+      "missing numbers",
+      "counting"
+    ],
+    "themes": [
+      "Christmas",
+      "Santa",
+      "Christmas tree",
+      "the Grinch"
+    ],
+    "labels": [
+      "interactive game",
+      "touch activity",
+      "whole-class activity",
+      "number bonds",
+      "20 baubles",
+      "sound effects",
+      "instant feedback",
+      "festive maths"
+    ],
+    "resource_type": "interactive game",
+    "language": "en-GB",
+    "estimated_minutes": 10,
+    "created": "2026-11-29",
+    "updated": "2026-11-29",
+    "url": "resources/year-2-magical-christmas-tree-number-bonds/"
   },
   {
     "id": "year-2-witch-apple-cart",
