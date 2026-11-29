@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Number bonds 10 and 20 — Open the Box</title>
+<style>
+:root{font-family:"Trebuchet MS",Arial,sans-serif;color:#253254;background:#e9f5ff}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 10% 0%,#fff1ad,transparent 34%),radial-gradient(circle at 95% 70%,#d8f7ec,transparent 39%),#e9f5ff}
+main{max-width:1060px;margin:auto;padding:24px 16px 48px}header{text-align:center}h1{font-size:clamp(2.15rem,5vw,3.65rem);color:#5634a6;margin:12px auto 8px}header p{font-size:clamp(1rem,2.5vw,1.3rem);line-height:1.5}
+.tabs{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0}.tabs button,.action{border:0;border-radius:15px;min-height:52px;padding:13px 22px;font:800 1.1rem "Trebuchet MS",Arial,sans-serif;cursor:pointer;background:#fff;color:#453080;box-shadow:0 4px 0 #c4b8e9}.tabs button[aria-pressed=true],.action{background:#6742c5;color:#fff;box-shadow:0 4px 0 #3c247d}
+.status{text-align:center;font-size:1.2rem;font-weight:800;min-height:1.6em}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:22px auto 26px}
+.box{position:relative;min-height:142px;border:5px solid white;border-radius:23px;background:linear-gradient(135deg,#ffca51,#eb842b);box-shadow:0 8px 0 #a85b24,0 12px 20px #334f7030;color:#fff;font:900 clamp(2.4rem,6vw,4.2rem) "Trebuchet MS",Arial,sans-serif;text-shadow:0 2px #9c521f;cursor:pointer;transition:transform .15s}
+.box:hover{transform:translateY(-4px)}.box:before{content:"🎁";display:block;font-size:1.35rem;text-shadow:none}.box.opened{background:linear-gradient(135deg,#52c9ae,#148c93);box-shadow:0 8px 0 #106a70,0 12px 20px #334f7030}.box.opened:before{content:"✓"}
+.panel{max-width:790px;background:white;border-radius:28px;margin:24px auto;padding:35px 24px;text-align:center;box-shadow:0 14px 36px #273e6633}.panel h2{color:#6843b6}.equation{font-size:clamp(2.25rem,8vw,5rem);font-weight:900;line-height:1.45;letter-spacing:.02em;margin:24px 0 30px;white-space:nowrap}.blank{display:inline-block;min-width:1.75em;border-bottom:6px solid #6843b6;vertical-align:baseline;color:#168266;padding:0 .12em}.answer{font-size:clamp(1.5rem,4vw,2.1rem);color:#08765a;font-weight:900;margin:16px auto 26px}.action{margin:8px}.secondary{background:#ffc44f;color:#352953;box-shadow:0 4px 0 #c18225}.helper{text-align:center;font-size:1rem;line-height:1.5}.hidden{display:none!important}button:focus-visible{outline:4px solid #1f63dd;outline-offset:4px}@media(max-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.box{min-height:98px}.panel{padding:24px 12px}.equation{letter-spacing:0}.tabs button{flex:1 1 145px}}@media(max-width:350px){.grid{gap:7px}.box{min-height:86px;border-width:3px}}
+</style>
+</head>
+<body><main><header><h1>🎁 Number bonds 10 and 20 🎁</h1><p>Open a box, find the missing number and make <strong>10</strong> or <strong>20</strong>!</p></header>
+<nav class="tabs" aria-label="Choose number bonds"><button type="button" data-set="0" aria-pressed="true">⭐ Make 10 · Boxes 1–5</button><button type="button" data-set="1" aria-pressed="false">🌈 Make 20 · Boxes 6–10</button></nav>
+<div id="home"><p id="status" class="status" role="status"></p><div id="grid" class="grid"></div><p class="helper">Choose a box. Say the missing number, then press “Show answer” to check.</p></div>
+<section id="panel" class="panel hidden" aria-labelledby="boxTitle"><h2 id="boxTitle"></h2><div id="equation" class="equation" aria-live="polite"></div><p id="answer" class="answer hidden" role="status"></p><button id="show" class="action" type="button">👀 Show answer</button><button id="back" class="action secondary" type="button">↩ Back to boxes</button></section>
+<p class="helper"><button id="reset" class="action secondary" type="button">🔄 Reset all boxes</button></p></main>
+<script>
+"use strict";
+const questions=[[7,10],[9,10],[5,10],[2,10],[0,10],[17,20],[19,20],[15,20],[12,20],[10,20]];
+const opened=new Set();let currentSet=0;let previousBox=null;
+const $=id=>document.getElementById(id);
+function render(){document.querySelectorAll("[data-set]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.set)===currentSet)));$("panel").classList.add("hidden");$("home").classList.remove("hidden");$("grid").replaceChildren();for(let i=currentSet*5;i<currentSet*5+5;i++){const b=document.createElement("button");b.type="button";b.className="box"+(opened.has(i)?" opened":"");b.textContent=i+1;b.setAttribute("aria-label","Open box "+(i+1)+(opened.has(i)?", already opened":""));b.onclick=()=>openBox(i);$("grid").append(b)}$("status").textContent=opened.size+" of 10 boxes opened"+(opened.size===10?" 🎉 Brilliant work!":"")}
+function openBox(i){previousBox=i;opened.add(i);const [first,target]=questions[i];$("home").classList.add("hidden");$("panel").classList.remove("hidden");$("boxTitle").textContent="🎁 Box "+(i+1);$("equation").replaceChildren(document.createTextNode(first+" + "));const blank=document.createElement("span");blank.className="blank";blank.textContent=" ? ";blank.setAttribute("aria-label","missing number");$("equation").append(blank,document.createTextNode(" = "+target));$("answer").textContent="✅ "+first+" + "+(target-first)+" = "+target;$("answer").classList.add("hidden");$("show").classList.remove("hidden");$("show").focus()}
+document.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>{currentSet=Number(b.dataset.set);render()});
+$("show").onclick=()=>{$("answer").classList.remove("hidden");$("show").classList.add("hidden");$("back").focus()};
+$("back").onclick=()=>{render();const b=[...$("grid").children].find(b=>Number(b.textContent)===previousBox+1);if(b)b.focus()};
+$("reset").onclick=()=>{opened.clear();render()};render();
+</script></body></html>
